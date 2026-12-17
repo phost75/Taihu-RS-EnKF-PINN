@@ -192,7 +192,7 @@ def test_pytorch_autograd_pinn():
 
     print(f"  [PASS] Network parameters   : {sum(p.numel() for p in model.parameters()):,}")
     print(f"  [PASS] 2,588-node 1-d time  : {dt_ms:.2f} ms (vs. 51,100 ms compiled 3D Fortran)")
-    print(f"  [PASS] Autograd |grad C|    : {float(grad_c.abs().mean()):.4f} | |Laplacian C|: {float(laplacian.abs().mean()):.4f}")
+    print(f"  [PASS] Autograd |grad C|    : {grad_c.detach().abs().mean().item():.4f} | |Laplacian C|: {laplacian.detach().abs().mean().item():.4f}")
     return True
 
 
