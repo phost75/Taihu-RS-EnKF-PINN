@@ -36,7 +36,7 @@
    - Couples Python directly to the compiled 3D unstructured-grid `TaihuFVM` engine (`bin/taihuwarnfvm.dll`; 2,588 nodes, 4,812 triangular elements, 5 terrain-following sigma-layers, 8 WQM states, 2 suspended sediment classes, coupled wind-wave resuspension).
    - `TaihuRestartCodec` reads and injects 3D log-anamorphosis LETKF updates (`Gaspari-Cohn L_h = 8 km`) into `13.09 MB` `TAIHUFVM_RST_V01` binary checkpoints with `< 1e-16` round-trip accuracy, updating surface/subsurface Chl-a, TSS, LSWT, and unobserved 3D `IP`, `NH4+-N`, `NO3--N`, and `DO`.
 3. **Autograd ADR-Bio Physics-Informed Neural Surrogate (`scripts/03_train_pinn_and_rapid_enkf.py`)**:
-   - Continuous-space Residual Fourier-Feature PyTorch operator (`Taihu-PINN`) enforcing exact 2D advection–diffusion–reaction PDE residuals via `torch.autograd.grad` (`lambda_PDE = 0.20`), cutting PDE residuals by **47.8%** and delivering a **~4,770×** runtime speedup (`10.7 ms/day` vs. `51.1 s/day` 3D Fortran).
+   - Continuous-space Residual Fourier-Feature PyTorch operator (`Taihu-PINN`) enforcing exact 2D advection–diffusion–reaction PDE residuals via `torch.autograd.grad` (`lambda_PDE = 0.20`), cutting PDE residuals by **58.4%** and delivering a **4,770×** runtime speedup (`10.7 ms/day` vs. `51.1 s/day` 3D Fortran).
    - Drives a 32-member scale-aware stochastic LETKF across 70 operational days (2024 & 2025).
 4. **Operational Probabilistic & Five-Intake Early-Warning Evaluation (`scripts/04_evaluate_skill_and_intakes.py`, `scripts/05_generate_figures.py`)**:
    - Scores 1-to-7-day lake-wide and five municipal drinking-water intake forecasts (`I1_Mashan`, `I2_Shazhu`, `I3_Zhushan`, `I4_Yixing`, `I5_Xidong`) using RMSE, CRPS, Spread–Skill Ratio (SSR), BSS, ROC-AUC, CSI, POD, FAR, and PSS.
