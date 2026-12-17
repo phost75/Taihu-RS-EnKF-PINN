@@ -1,0 +1,219 @@
+{
+  "surrogate_benchmark": {
+    "Taihu-PINN": {
+      "chla_rmse_1d_ugl": 6.768,
+      "chla_r2_1d": 0.7996,
+      "tss_rmse_1d_mgl": 62.836,
+      "ip_rmse_1d_mgl": 0.01478,
+      "lambda_pde": 0.2,
+      "rollout_10d_rmse_ugl": 13.14,
+      "rollout_10d_r": 0.3084,
+      "mass_drift_10d_pct": 41.49,
+      "pde_residual_rms": 0.536,
+      "runtime_1d_s": 0.01071,
+      "speedup_vs_3d_fvm": 4770.2
+    },
+    "PINN-L0.05": {
+      "chla_rmse_1d_ugl": 8.938,
+      "chla_r2_1d": 0.6702,
+      "tss_rmse_1d_mgl": 58.966,
+      "ip_rmse_1d_mgl": 0.01977,
+      "lambda_pde": 0.05,
+      "rollout_10d_rmse_ugl": 14.5,
+      "rollout_10d_r": 0.0557,
+      "mass_drift_10d_pct": 42.0,
+      "pde_residual_rms": 1.0476,
+      "runtime_1d_s": 0.01071,
+      "speedup_vs_3d_fvm": 4770.2
+    },
+    "PINN-L0.50": {
+      "chla_rmse_1d_ugl": 7.925,
+      "chla_r2_1d": 0.7073,
+      "tss_rmse_1d_mgl": 71.19,
+      "ip_rmse_1d_mgl": 0.01977,
+      "lambda_pde": 0.5,
+      "rollout_10d_rmse_ugl": 12.605,
+      "rollout_10d_r": 0.0456,
+      "mass_drift_10d_pct": 5.07,
+      "pde_residual_rms": 0.5242,
+      "runtime_1d_s": 0.01071,
+      "speedup_vs_3d_fvm": 4770.2
+    },
+    "NN-DataOnly": {
+      "chla_rmse_1d_ugl": 8.629,
+      "chla_r2_1d": 0.7066,
+      "tss_rmse_1d_mgl": 66.911,
+      "ip_rmse_1d_mgl": 0.00983,
+      "lambda_pde": 0.0,
+      "rollout_10d_rmse_ugl": 23.642,
+      "rollout_10d_r": 0.3559,
+      "mass_drift_10d_pct": 10.22,
+      "pde_residual_rms": 1.29,
+      "runtime_1d_s": 0.01071,
+      "speedup_vs_3d_fvm": 4770.2
+    },
+    "ML-GBR": {
+      "chla_rmse_1d_ugl": 6.026,
+      "chla_r2_1d": 0.8447,
+      "tss_rmse_1d_mgl": 131.919,
+      "ip_rmse_1d_mgl": 0.01074,
+      "lambda_pde": null,
+      "rollout_10d_rmse_ugl": 22.406,
+      "rollout_10d_r": -0.0971,
+      "mass_drift_10d_pct": 62.42,
+      "pde_residual_rms": null,
+      "runtime_1d_s": 0.045,
+      "speedup_vs_3d_fvm": 1135.6
+    },
+    "Persistence": {
+      "chla_rmse_1d_ugl": 7.464,
+      "chla_r2_1d": 0.7862,
+      "tss_rmse_1d_mgl": 76.357,
+      "ip_rmse_1d_mgl": 0.01403,
+      "lambda_pde": null,
+      "rollout_10d_rmse_ugl": 16.555,
+      "rollout_10d_r": -0.3602,
+      "mass_drift_10d_pct": 32.83,
+      "pde_residual_rms": null,
+      "runtime_1d_s": 0.0001,
+      "speedup_vs_3d_fvm": null
+    }
+  },
+  "pinn_history": {
+    "epoch": [
+      1,
+      10,
+      25,
+      50,
+      80,
+      110,
+      140
+    ],
+    "loss_total": [
+      1.6661,
+      1.04583,
+      0.92323,
+      0.78306,
+      0.74844,
+      0.71858,
+      0.65526
+    ],
+    "loss_data": [
+      1.46461,
+      0.97145,
+      0.84513,
+      0.74457,
+      0.71072,
+      0.68406,
+      0.61992
+    ],
+    "loss_pde": [
+      1.00742,
+      0.3719,
+      0.39049,
+      0.19248,
+      0.18858,
+      0.17256,
+      0.17668
+    ]
+  },
+  "nn_history": {
+    "epoch": [
+      1,
+      10,
+      25,
+      50,
+      80,
+      110,
+      140
+    ],
+    "loss_total": [
+      1.38036,
+      0.84967,
+      0.78517,
+      0.73869,
+      0.57468,
+      0.55629,
+      0.54938
+    ],
+    "loss_data": [
+      1.38036,
+      0.84967,
+      0.78517,
+      0.73869,
+      0.57468,
+      0.55629,
+      0.54938
+    ],
+    "loss_pde": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "sensitivity": {
+    "localization": [
+      {
+        "L_km": 3.0,
+        "s2_fc_rmse_ugl": 27.11,
+        "s2_fc_crps_ugl": 10.926
+      },
+      {
+        "L_km": 6.0,
+        "s2_fc_rmse_ugl": 27.004,
+        "s2_fc_crps_ugl": 10.218
+      },
+      {
+        "L_km": 8.0,
+        "s2_fc_rmse_ugl": 27.438,
+        "s2_fc_crps_ugl": 10.358
+      },
+      {
+        "L_km": 12.0,
+        "s2_fc_rmse_ugl": 28.135,
+        "s2_fc_crps_ugl": 10.464
+      },
+      {
+        "L_km": 20.0,
+        "s2_fc_rmse_ugl": 28.745,
+        "s2_fc_crps_ugl": 10.303
+      }
+    ],
+    "ensemble_size": [
+      {
+        "n_ens": 8,
+        "s2_fc_rmse_ugl": 27.747,
+        "s2_fc_crps_ugl": 10.745,
+        "elapsed_s": 30.73
+      },
+      {
+        "n_ens": 16,
+        "s2_fc_rmse_ugl": 27.576,
+        "s2_fc_crps_ugl": 10.486,
+        "elapsed_s": 55.41
+      },
+      {
+        "n_ens": 32,
+        "s2_fc_rmse_ugl": 27.602,
+        "s2_fc_crps_ugl": 10.409,
+        "elapsed_s": 104.9
+      },
+      {
+        "n_ens": 64,
+        "s2_fc_rmse_ugl": 27.366,
+        "s2_fc_crps_ugl": 10.193,
+        "elapsed_s": 206.07
+      }
+    ]
+  },
+  "shore_error_model": {
+    "sigma_s2": 0.18,
+    "sigma_mod_pelagic": 0.289,
+    "delta_sigma_coast": 0.18,
+    "L_coast_km": 2.5
+  }
+}

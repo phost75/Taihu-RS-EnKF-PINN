@@ -1,0 +1,21 @@
+# ==============================================================================
+# Lake Taihu Inflow and Outflow River Configuration File (river.dat)
+#
+# Format:
+# Line 1: Number of rivers (N)
+# Following N lines:
+#   Name  NodeID  Discharge(m3/s)  Temperature(degC)  [NumTimeSeriesPoints]
+#
+# Discharge sign convention:
+#   Positive (+) = Inflow into lake (入湖注水, e.g. Tiaoxi, Changxing, Dapukou)
+#   Negative (-) = Outflow from lake (出湖排水, e.g. Taipu River, Wangyu River)
+#
+# If NumTimeSeriesPoints > 0, provide subsequent lines of:
+#   Time(hours)  Discharge(m3/s)
+# ==============================================================================
+5
+Tiaoxi       360    50.0    19.5    0
+Changxing     81    25.0    19.0    0
+Dapukou       97    30.0    18.5    0
+Wangyu       174   -20.0    20.0    0
+Taipu        322   -85.0    20.0    0

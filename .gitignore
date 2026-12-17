@@ -1,0 +1,26 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large intermediate runtime outputs & checkpoints
+model_runs/
+*.rst
+*.npz
+*.tif
+*.tiff
+
+# Strictly exclude any Fortran/C/IDE source or build artifacts
+*.f90
+*.f95
+*.for
+*.f
+*.vfproj
+*.sln
+*.obj
+*.mod
+*.pdb
+*.lib
+*.exp

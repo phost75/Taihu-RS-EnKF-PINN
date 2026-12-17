@@ -1,0 +1,38 @@
+# Taihu-RS-EnKF-PINN v1.0 Licensing Terms
+
+This repository adopts a dual license separating the open-source data assimilation, physics-informed neural surrogate, and Google Earth Engine codebase from the compiled 64-bit native finite-volume simulation engine:
+
+---
+
+## 1. Open-Source Python, PyTorch, GEE Scripts, Examples, and Summary Outputs (`scripts/`, `gee/`, `examples/`, `data_summary/`, `README.md`) — MIT License
+
+Copyright (c) 2026 Tao Han, Jinbang Cai, Wei Zhuang, Zhen Yang, and Guie Zhu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 2. Compiled Windows x64 `TaihuFVM` Simulation Engine (`bin/`) — Academic Freeware Binary License (CC BY-NC 4.0)
+
+The compiled Windows 64-bit native finite-volume simulation library (`bin/taihuwarnfvm.dll`) and bundled Lake Taihu unstructured mesh and river boundary configuration files (`bin/file/modeldata`, `bin/file/river.dat`) are distributed free of charge for non-commercial academic research, education, and peer-review reproducibility under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license (https://creativecommons.org/licenses/by-nc/4.0/).
+
+- **Attribution**: Users must cite the accompanying *Environmental Modelling & Software* publication when publishing results generated with `Taihu-RS-EnKF-PINN` or `taihuwarnfvm.dll`.
+- **Non-Commercial Use**: Free for academic, educational, and public-interest water-management evaluation. Commercial redistribution or licensing requires prior written permission from the developers (`Than@niglas.ac.cn`).
+- **Source Code Status**: The underlying Fortran numerical source code (`taihufvmtecNew`) is distributed exclusively in compiled binary form (`taihuwarnfvm.dll`) for institutional intellectual-property protection while ensuring full executable reproducibility via an open C-ABI `ctypes` interface and bit-exact `TAIHUFVM_RST_V01` checkpoint codec (`scripts/taihufvm_letkf_core.py`).
+- **Third-Party Runtime**: The redistributed Intel OpenMP runtime library (`bin/libiomp5md.dll`) remains subject to the Intel Simplified Software License.

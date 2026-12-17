@@ -1,0 +1,139 @@
+{
+  "campaigns": [
+    {
+      "id": "C2024",
+      "name": "2024 Heatwave-Bloom Campaign",
+      "start": "2024-07-21",
+      "end": "2024-09-09"
+    },
+    {
+      "id": "C2025",
+      "name": "2025 Post-Restoration Heat Campaign",
+      "start": "2025-08-05",
+      "end": "2025-09-05"
+    }
+  ],
+  "intakes": [
+    {
+      "id": "I1_Mashan",
+      "name": "Mashan / Meiliang Bay",
+      "lon": 120.115,
+      "lat": 31.43,
+      "zone": "MB",
+      "node_idxs": [
+        135,
+        136,
+        137,
+        134,
+        149
+      ],
+      "nearest_node": 135
+    },
+    {
+      "id": "I2_Shazhu",
+      "name": "Shazhu / Gonghu Bay",
+      "lon": 120.285,
+      "lat": 31.435,
+      "zone": "GB",
+      "node_idxs": [
+        198,
+        197,
+        191,
+        199,
+        192
+      ],
+      "nearest_node": 198
+    },
+    {
+      "id": "I3_Zhushan",
+      "name": "Zhushan Bay Intake",
+      "lon": 120.035,
+      "lat": 31.445,
+      "zone": "ZB",
+      "node_idxs": [
+        122,
+        121,
+        123,
+        2533,
+        120
+      ],
+      "nearest_node": 122
+    },
+    {
+      "id": "I4_Yixing",
+      "name": "Western Coast / Yixing",
+      "lon": 119.975,
+      "lat": 31.265,
+      "zone": "WC",
+      "node_idxs": [
+        1316,
+        1317,
+        1099,
+        1537,
+        1315
+      ],
+      "nearest_node": 1316
+    },
+    {
+      "id": "I5_Xidong",
+      "name": "Southern/East Intake",
+      "lon": 120.295,
+      "lat": 31.085,
+      "zone": "SC",
+      "node_idxs": [
+        41,
+        42,
+        40,
+        2275,
+        2273
+      ],
+      "nearest_node": 41
+    }
+  ],
+  "cern_calibration": {
+    "n_chla_matchups": 696,
+    "chla_lin_coef": [
+      2.8008107421485566,
+      11.405151512754262,
+      -0.008791905079700513
+    ],
+    "chla_lin_r_log": 0.3832753271202228,
+    "chla_gbr_r_log": 0.40960736819156446,
+    "chla_gbr_rmse_log": 0.8034250992439171,
+    "n_tss_matchups": 591,
+    "tss_lin_coef": [
+      2.5091129964339034,
+      15.196492358605571,
+      2.0252968732788137
+    ],
+    "tss_lin_r_log": 0.5479337965082943,
+    "chla_median_insitu": 11.405000000000001,
+    "spm_median_insitu": 49.0
+  },
+  "s2_modis_crosscal": {
+    "n_sync_dates": 8,
+    "sync_dates": [
+      "C2024_2024-07-31",
+      "C2024_2024-08-05",
+      "C2024_2024-08-10",
+      "C2024_2024-08-15",
+      "C2024_2024-08-25",
+      "C2024_2024-08-30",
+      "C2024_2024-09-04",
+      "C2024_2024-09-09"
+    ],
+    "n_node_pairs_chla": 10670,
+    "chla_log_slope": 0.9418051445890865,
+    "chla_log_intercept": 0.37370784737453494,
+    "chla_r_log": 0.7889669055175051,
+    "chla_rmse_log": 0.34222141878405443,
+    "chla_rmse_ugl": 16.97498662534662,
+    "tss_log_slope": 0.7899024202111513,
+    "tss_log_intercept": 0.8313602697706357,
+    "tss_r_log": 0.4611867598695471,
+    "tss_rmse_mgl": 28.903639208000598
+  },
+  "n_s2_scenes": 15,
+  "n_modis_days": 53,
+  "n_active_nodes": 1544
+}

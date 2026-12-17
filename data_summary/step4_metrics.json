@@ -1,0 +1,2818 @@
+{
+  "fvm_3d_oses": {
+    "OL_2024": {
+      "n_days": 10,
+      "s2_forecast": {
+        "n": 2652,
+        "rmse": 78.96,
+        "mae": 68.229,
+        "bias": 62.552,
+        "r": 0.0735,
+        "r2_corr": 0.0054,
+        "nse": -5.2352
+      },
+      "s2_analysis": {
+        "n": 2652,
+        "rmse": 78.96,
+        "mae": 68.229,
+        "bias": 62.552,
+        "r": 0.0735,
+        "r2_corr": 0.0054,
+        "nse": -5.2352
+      },
+      "s2_nearshore_fc": {
+        "n": 1105,
+        "rmse": 80.817,
+        "mae": 67.45,
+        "bias": 53.974,
+        "r": 0.0948,
+        "r2_corr": 0.009,
+        "nse": -2.0202
+      },
+      "s2_nearshore_an": {
+        "n": 1105,
+        "rmse": 80.817,
+        "mae": 67.45,
+        "bias": 53.974,
+        "r": 0.0948,
+        "r2_corr": 0.009,
+        "nse": -2.0202
+      },
+      "mod_forecast": {
+        "n": 15440,
+        "rmse": 61.6,
+        "mae": 53.673,
+        "bias": 50.327,
+        "r": 0.0597,
+        "r2_corr": 0.0036,
+        "nse": -7.1914
+      },
+      "mod_analysis": {
+        "n": 15440,
+        "rmse": 61.6,
+        "mae": 53.673,
+        "bias": 50.327,
+        "r": 0.0597,
+        "r2_corr": 0.0036,
+        "nse": -7.1914
+      },
+      "tss_forecast": {
+        "n": 2652,
+        "rmse": 51.373,
+        "mae": 44.611,
+        "bias": -29.397,
+        "r": -0.53,
+        "r2_corr": 0.2809,
+        "nse": -7.0812
+      },
+      "tss_analysis": {
+        "n": 2652,
+        "rmse": 51.373,
+        "mae": 44.611,
+        "bias": -29.397,
+        "r": -0.53,
+        "r2_corr": 0.2809,
+        "nse": -7.0812
+      },
+      "mean_ip_ugl": 12.71,
+      "mean_din_mgl": 1.397,
+      "mean_do_mgl": 8.26,
+      "mean_kd_m1": 3.53
+    },
+    "DA_MOD_2024": {
+      "n_days": 10,
+      "s2_forecast": {
+        "n": 2652,
+        "rmse": 31.386,
+        "mae": 17.214,
+        "bias": 7.957,
+        "r": 0.3449,
+        "r2_corr": 0.1189,
+        "nse": 0.0148
+      },
+      "s2_analysis": {
+        "n": 2652,
+        "rmse": 28.087,
+        "mae": 9.569,
+        "bias": -2.413,
+        "r": 0.4662,
+        "r2_corr": 0.2174,
+        "nse": 0.211
+      },
+      "s2_nearshore_fc": {
+        "n": 1105,
+        "rmse": 45.718,
+        "mae": 26.053,
+        "bias": 4.898,
+        "r": 0.3016,
+        "r2_corr": 0.0909,
+        "nse": 0.0335
+      },
+      "s2_nearshore_an": {
+        "n": 1105,
+        "rmse": 42.655,
+        "mae": 18.234,
+        "bias": -6.431,
+        "r": 0.4261,
+        "r2_corr": 0.1816,
+        "nse": 0.1587
+      },
+      "mod_forecast": {
+        "n": 15440,
+        "rmse": 22.321,
+        "mae": 13.215,
+        "bias": 8.572,
+        "r": 0.3988,
+        "r2_corr": 0.1591,
+        "nse": -0.0756
+      },
+      "mod_analysis": {
+        "n": 15440,
+        "rmse": 17.692,
+        "mae": 5.266,
+        "bias": -0.286,
+        "r": 0.5699,
+        "r2_corr": 0.3248,
+        "nse": 0.3243
+      },
+      "tss_forecast": {
+        "n": 2652,
+        "rmse": 51.036,
+        "mae": 44.33,
+        "bias": -29.275,
+        "r": -0.5302,
+        "r2_corr": 0.2811,
+        "nse": -6.9755
+      },
+      "tss_analysis": {
+        "n": 2652,
+        "rmse": 38.413,
+        "mae": 28.578,
+        "bias": -12.245,
+        "r": -0.2513,
+        "r2_corr": 0.0632,
+        "nse": -3.5181
+      },
+      "mean_ip_ugl": 18.46,
+      "mean_din_mgl": 0.823,
+      "mean_do_mgl": 8.52,
+      "mean_kd_m1": 2.78
+    },
+    "DA_S2_2024": {
+      "n_days": 10,
+      "s2_forecast": {
+        "n": 2652,
+        "rmse": 56.748,
+        "mae": 48.952,
+        "bias": 42.267,
+        "r": 0.1358,
+        "r2_corr": 0.0185,
+        "nse": -2.2207
+      },
+      "s2_analysis": {
+        "n": 2652,
+        "rmse": 27.782,
+        "mae": 8.257,
+        "bias": -1.735,
+        "r": 0.4808,
+        "r2_corr": 0.2312,
+        "nse": 0.2281
+      },
+      "s2_nearshore_fc": {
+        "n": 1105,
+        "rmse": 64.857,
+        "mae": 53.719,
+        "bias": 37.988,
+        "r": 0.1222,
+        "r2_corr": 0.0149,
+        "nse": -0.9451
+      },
+      "s2_nearshore_an": {
+        "n": 1105,
+        "rmse": 42.297,
+        "mae": 17.2,
+        "bias": -4.833,
+        "r": 0.4287,
+        "r2_corr": 0.1838,
+        "nse": 0.1727
+      },
+      "mod_forecast": {
+        "n": 15440,
+        "rmse": 36.957,
+        "mae": 27.475,
+        "bias": 23.303,
+        "r": 0.1684,
+        "r2_corr": 0.0284,
+        "nse": -1.9485
+      },
+      "mod_analysis": {
+        "n": 15440,
+        "rmse": 28.695,
+        "mae": 19.282,
+        "bias": 14.375,
+        "r": 0.2335,
+        "r2_corr": 0.0545,
+        "nse": -0.7775
+      },
+      "tss_forecast": {
+        "n": 2652,
+        "rmse": 51.298,
+        "mae": 44.526,
+        "bias": -29.29,
+        "r": -0.5287,
+        "r2_corr": 0.2795,
+        "nse": -7.0577
+      },
+      "tss_analysis": {
+        "n": 2652,
+        "rmse": 36.59,
+        "mae": 24.822,
+        "bias": -8.645,
+        "r": -0.0477,
+        "r2_corr": 0.0023,
+        "nse": -3.0995
+      },
+      "mean_ip_ugl": 16.74,
+      "mean_din_mgl": 1.016,
+      "mean_do_mgl": 8.55,
+      "mean_kd_m1": 3.07
+    },
+    "DA_S2MOD_2024": {
+      "n_days": 10,
+      "s2_forecast": {
+        "n": 2652,
+        "rmse": 31.556,
+        "mae": 17.305,
+        "bias": 8.068,
+        "r": 0.3417,
+        "r2_corr": 0.1168,
+        "nse": 0.0041
+      },
+      "s2_analysis": {
+        "n": 2652,
+        "rmse": 27.055,
+        "mae": 8.053,
+        "bias": -2.152,
+        "r": 0.5236,
+        "r2_corr": 0.2742,
+        "nse": 0.2679
+      },
+      "s2_nearshore_fc": {
+        "n": 1105,
+        "rmse": 45.956,
+        "mae": 26.175,
+        "bias": 5.065,
+        "r": 0.2986,
+        "r2_corr": 0.0892,
+        "nse": 0.0234
+      },
+      "s2_nearshore_an": {
+        "n": 1105,
+        "rmse": 41.169,
+        "mae": 16.711,
+        "bias": -5.083,
+        "r": 0.4781,
+        "r2_corr": 0.2285,
+        "nse": 0.2163
+      },
+      "mod_forecast": {
+        "n": 15440,
+        "rmse": 22.251,
+        "mae": 13.138,
+        "bias": 8.574,
+        "r": 0.4143,
+        "r2_corr": 0.1716,
+        "nse": -0.0689
+      },
+      "mod_analysis": {
+        "n": 15440,
+        "rmse": 17.861,
+        "mae": 5.622,
+        "bias": -0.219,
+        "r": 0.5595,
+        "r2_corr": 0.3131,
+        "nse": 0.3113
+      },
+      "tss_forecast": {
+        "n": 2652,
+        "rmse": 51.004,
+        "mae": 44.297,
+        "bias": -29.237,
+        "r": -0.5297,
+        "r2_corr": 0.2806,
+        "nse": -6.9657
+      },
+      "tss_analysis": {
+        "n": 2652,
+        "rmse": 36.191,
+        "mae": 24.594,
+        "bias": -8.556,
+        "r": -0.0376,
+        "r2_corr": 0.0014,
+        "nse": -3.0107
+      },
+      "mean_ip_ugl": 19.21,
+      "mean_din_mgl": 0.806,
+      "mean_do_mgl": 8.54,
+      "mean_kd_m1": 2.78
+    },
+    "OL_2025": {
+      "n_days": 10,
+      "s2_forecast": {
+        "n": 4579,
+        "rmse": 39.483,
+        "mae": 31.779,
+        "bias": 21.538,
+        "r": 0.2252,
+        "r2_corr": 0.0507,
+        "nse": -0.3561
+      },
+      "s2_analysis": {
+        "n": 4579,
+        "rmse": 39.483,
+        "mae": 31.779,
+        "bias": 21.538,
+        "r": 0.2252,
+        "r2_corr": 0.0507,
+        "nse": -0.3561
+      },
+      "s2_nearshore_fc": {
+        "n": 1958,
+        "rmse": 49.745,
+        "mae": 35.718,
+        "bias": 12.385,
+        "r": 0.1883,
+        "r2_corr": 0.0355,
+        "nse": -0.0304
+      },
+      "s2_nearshore_an": {
+        "n": 1958,
+        "rmse": 49.745,
+        "mae": 35.718,
+        "bias": 12.385,
+        "r": 0.1883,
+        "r2_corr": 0.0355,
+        "nse": -0.0304
+      },
+      "mod_forecast": {},
+      "mod_analysis": {},
+      "tss_forecast": {
+        "n": 4579,
+        "rmse": 464.866,
+        "mae": 227.304,
+        "bias": 179.98,
+        "r": 0.365,
+        "r2_corr": 0.1332,
+        "nse": -1058.7571
+      },
+      "tss_analysis": {
+        "n": 4579,
+        "rmse": 464.866,
+        "mae": 227.304,
+        "bias": 179.98,
+        "r": 0.365,
+        "r2_corr": 0.1332,
+        "nse": -1058.7571
+      },
+      "mean_ip_ugl": 9.93,
+      "mean_din_mgl": 1.475,
+      "mean_do_mgl": 6.71,
+      "mean_kd_m1": 4.39
+    },
+    "DA_S2ABC_2025": {
+      "n_days": 10,
+      "s2_forecast": {
+        "n": 4579,
+        "rmse": 33.439,
+        "mae": 18.914,
+        "bias": 8.453,
+        "r": 0.3302,
+        "r2_corr": 0.109,
+        "nse": 0.0273
+      },
+      "s2_analysis": {
+        "n": 4579,
+        "rmse": 26.176,
+        "mae": 7.82,
+        "bias": -1.957,
+        "r": 0.6422,
+        "r2_corr": 0.4125,
+        "nse": 0.4039
+      },
+      "s2_nearshore_fc": {
+        "n": 1958,
+        "rmse": 47.671,
+        "mae": 28.644,
+        "bias": 5.665,
+        "r": 0.2778,
+        "r2_corr": 0.0772,
+        "nse": 0.0537
+      },
+      "s2_nearshore_an": {
+        "n": 1958,
+        "rmse": 39.272,
+        "mae": 15.976,
+        "bias": -4.61,
+        "r": 0.6081,
+        "r2_corr": 0.3698,
+        "nse": 0.3578
+      },
+      "mod_forecast": {},
+      "mod_analysis": {},
+      "tss_forecast": {
+        "n": 4579,
+        "rmse": 469.151,
+        "mae": 230.817,
+        "bias": 183.589,
+        "r": 0.374,
+        "r2_corr": 0.1399,
+        "nse": -1078.3841
+      },
+      "tss_analysis": {
+        "n": 4579,
+        "rmse": 84.25,
+        "mae": 41.565,
+        "bias": 18.267,
+        "r": 0.3327,
+        "r2_corr": 0.1107,
+        "nse": -33.809
+      },
+      "mean_ip_ugl": 11.1,
+      "mean_din_mgl": 1.126,
+      "mean_do_mgl": 7.12,
+      "mean_kd_m1": 4.26
+    }
+  },
+  "lead_time_skill": {
+    "C2024_OL": [
+      {
+        "lead_day": 1,
+        "rmse_all": 50.267,
+        "r_all": -0.1413,
+        "bias_all": 41.878,
+        "crps_all": 27.376,
+        "spread_all": 40.206,
+        "spread_skill_ratio": 0.8,
+        "rmse_s2": 50.543,
+        "r_s2": -0.1347,
+        "crps_s2": 28.372,
+        "rmse_s2_near": 51.341,
+        "crps_s2_near": 28.578
+      },
+      {
+        "lead_day": 2,
+        "rmse_all": 50.961,
+        "r_all": -0.1496,
+        "bias_all": 42.717,
+        "crps_all": 27.889,
+        "spread_all": 41.005,
+        "spread_skill_ratio": 0.805,
+        "rmse_s2": 51.382,
+        "r_s2": -0.1485,
+        "crps_s2": 28.999,
+        "rmse_s2_near": 51.713,
+        "crps_s2_near": 29.124
+      },
+      {
+        "lead_day": 3,
+        "rmse_all": 51.568,
+        "r_all": -0.1545,
+        "bias_all": 43.122,
+        "crps_all": 28.319,
+        "spread_all": 41.115,
+        "spread_skill_ratio": 0.797,
+        "rmse_s2": 51.247,
+        "r_s2": -0.1417,
+        "crps_s2": 28.862,
+        "rmse_s2_near": 52.106,
+        "crps_s2_near": 28.949
+      },
+      {
+        "lead_day": 4,
+        "rmse_all": 51.851,
+        "r_all": -0.1539,
+        "bias_all": 43.24,
+        "crps_all": 28.248,
+        "spread_all": 41.525,
+        "spread_skill_ratio": 0.801,
+        "rmse_s2": 50.038,
+        "r_s2": -0.1298,
+        "crps_s2": 28.072,
+        "rmse_s2_near": 50.561,
+        "crps_s2_near": 27.928
+      },
+      {
+        "lead_day": 5,
+        "rmse_all": 51.385,
+        "r_all": -0.1528,
+        "bias_all": 42.631,
+        "crps_all": 27.791,
+        "spread_all": 41.712,
+        "spread_skill_ratio": 0.812,
+        "rmse_s2": 50.015,
+        "r_s2": -0.1267,
+        "crps_s2": 27.934,
+        "rmse_s2_near": 50.956,
+        "crps_s2_near": 28.086
+      },
+      {
+        "lead_day": 6,
+        "rmse_all": 51.384,
+        "r_all": -0.157,
+        "bias_all": 42.341,
+        "crps_all": 27.703,
+        "spread_all": 41.508,
+        "spread_skill_ratio": 0.808,
+        "rmse_s2": 49.177,
+        "r_s2": -0.1194,
+        "crps_s2": 27.211,
+        "rmse_s2_near": 52.212,
+        "crps_s2_near": 28.352
+      },
+      {
+        "lead_day": 7,
+        "rmse_all": 51.06,
+        "r_all": -0.1554,
+        "bias_all": 41.829,
+        "crps_all": 27.488,
+        "spread_all": 41.357,
+        "spread_skill_ratio": 0.81,
+        "rmse_s2": 49.141,
+        "r_s2": -0.1333,
+        "crps_s2": 27.177,
+        "rmse_s2_near": 51.683,
+        "crps_s2_near": 28.172
+      }
+    ],
+    "C2024_DA_MOD": [
+      {
+        "lead_day": 1,
+        "rmse_all": 14.868,
+        "r_all": 0.4019,
+        "bias_all": 7.201,
+        "crps_all": 6.903,
+        "spread_all": 10.917,
+        "spread_skill_ratio": 0.734,
+        "rmse_s2": 18.107,
+        "r_s2": 0.2415,
+        "crps_s2": 7.962,
+        "rmse_s2_near": 24.044,
+        "crps_s2_near": 11.332
+      },
+      {
+        "lead_day": 2,
+        "rmse_all": 22.813,
+        "r_all": 0.169,
+        "bias_all": 14.317,
+        "crps_all": 11.407,
+        "spread_all": 16.747,
+        "spread_skill_ratio": 0.734,
+        "rmse_s2": 26.823,
+        "r_s2": 0.0566,
+        "crps_s2": 13.181,
+        "rmse_s2_near": 31.806,
+        "crps_s2_near": 15.674
+      },
+      {
+        "lead_day": 3,
+        "rmse_all": 31.369,
+        "r_all": 0.0555,
+        "bias_all": 21.153,
+        "crps_all": 15.835,
+        "spread_all": 22.388,
+        "spread_skill_ratio": 0.714,
+        "rmse_s2": 32.433,
+        "r_s2": -0.0063,
+        "crps_s2": 16.747,
+        "rmse_s2_near": 36.25,
+        "crps_s2_near": 18.657
+      },
+      {
+        "lead_day": 4,
+        "rmse_all": 37.704,
+        "r_all": 0.0031,
+        "bias_all": 26.23,
+        "crps_all": 19.089,
+        "spread_all": 26.537,
+        "spread_skill_ratio": 0.704,
+        "rmse_s2": 38.26,
+        "r_s2": -0.0397,
+        "crps_s2": 20.079,
+        "rmse_s2_near": 40.945,
+        "crps_s2_near": 21.414
+      },
+      {
+        "lead_day": 5,
+        "rmse_all": 41.557,
+        "r_all": -0.0278,
+        "bias_all": 29.5,
+        "crps_all": 21.152,
+        "spread_all": 29.366,
+        "spread_skill_ratio": 0.707,
+        "rmse_s2": 40.721,
+        "r_s2": -0.0617,
+        "crps_s2": 21.448,
+        "rmse_s2_near": 43.635,
+        "crps_s2_near": 22.868
+      },
+      {
+        "lead_day": 6,
+        "rmse_all": 44.397,
+        "r_all": -0.0533,
+        "bias_all": 32.33,
+        "crps_all": 22.862,
+        "spread_all": 32.07,
+        "spread_skill_ratio": 0.722,
+        "rmse_s2": 44.823,
+        "r_s2": -0.0739,
+        "crps_s2": 23.293,
+        "rmse_s2_near": 47.477,
+        "crps_s2_near": 24.899
+      },
+      {
+        "lead_day": 7,
+        "rmse_all": 45.805,
+        "r_all": -0.0743,
+        "bias_all": 34.187,
+        "crps_all": 23.73,
+        "spread_all": 33.752,
+        "spread_skill_ratio": 0.737,
+        "rmse_s2": 45.231,
+        "r_s2": -0.0841,
+        "crps_s2": 23.901,
+        "rmse_s2_near": 48.845,
+        "crps_s2_near": 25.769
+      }
+    ],
+    "C2024_DA_S2": [
+      {
+        "lead_day": 1,
+        "rmse_all": 28.392,
+        "r_all": 0.1174,
+        "bias_all": 18.122,
+        "crps_all": 13.938,
+        "spread_all": 21.885,
+        "spread_skill_ratio": 0.771,
+        "rmse_s2": 37.544,
+        "r_s2": -0.0415,
+        "crps_s2": 20.143,
+        "rmse_s2_near": 42.314,
+        "crps_s2_near": 22.845
+      },
+      {
+        "lead_day": 2,
+        "rmse_all": 32.599,
+        "r_all": 0.0527,
+        "bias_all": 22.764,
+        "crps_all": 16.605,
+        "spread_all": 25.016,
+        "spread_skill_ratio": 0.767,
+        "rmse_s2": 37.709,
+        "r_s2": -0.0447,
+        "crps_s2": 20.205,
+        "rmse_s2_near": 42.48,
+        "crps_s2_near": 22.976
+      },
+      {
+        "lead_day": 3,
+        "rmse_all": 36.513,
+        "r_all": -0.0007,
+        "bias_all": 26.862,
+        "crps_all": 18.981,
+        "spread_all": 28.144,
+        "spread_skill_ratio": 0.771,
+        "rmse_s2": 37.69,
+        "r_s2": -0.0366,
+        "crps_s2": 20.141,
+        "rmse_s2_near": 41.793,
+        "crps_s2_near": 22.661
+      },
+      {
+        "lead_day": 4,
+        "rmse_all": 39.258,
+        "r_all": -0.0271,
+        "bias_all": 29.588,
+        "crps_all": 20.542,
+        "spread_all": 30.189,
+        "spread_skill_ratio": 0.769,
+        "rmse_s2": 37.449,
+        "r_s2": -0.039,
+        "crps_s2": 20.079,
+        "rmse_s2_near": 41.565,
+        "crps_s2_near": 22.424
+      },
+      {
+        "lead_day": 5,
+        "rmse_all": 42.163,
+        "r_all": -0.0576,
+        "bias_all": 32.061,
+        "crps_all": 22.087,
+        "spread_all": 32.144,
+        "spread_skill_ratio": 0.762,
+        "rmse_s2": 37.193,
+        "r_s2": -0.0371,
+        "crps_s2": 19.889,
+        "rmse_s2_near": 41.435,
+        "crps_s2_near": 22.018
+      },
+      {
+        "lead_day": 6,
+        "rmse_all": 44.127,
+        "r_all": -0.0781,
+        "bias_all": 33.904,
+        "crps_all": 23.242,
+        "spread_all": 34.274,
+        "spread_skill_ratio": 0.777,
+        "rmse_s2": 45.442,
+        "r_s2": -0.1032,
+        "crps_s2": 24.639,
+        "rmse_s2_near": 48.715,
+        "crps_s2_near": 26.02
+      },
+      {
+        "lead_day": 7,
+        "rmse_all": 44.815,
+        "r_all": -0.085,
+        "bias_all": 34.693,
+        "crps_all": 23.619,
+        "spread_all": 35.174,
+        "spread_skill_ratio": 0.785,
+        "rmse_s2": 45.775,
+        "r_s2": -0.0961,
+        "crps_s2": 24.937,
+        "rmse_s2_near": 50.231,
+        "crps_s2_near": 26.89
+      }
+    ],
+    "C2024_DA_S2MOD": [
+      {
+        "lead_day": 1,
+        "rmse_all": 14.881,
+        "r_all": 0.4066,
+        "bias_all": 7.109,
+        "crps_all": 6.858,
+        "spread_all": 10.88,
+        "spread_skill_ratio": 0.731,
+        "rmse_s2": 17.922,
+        "r_s2": 0.2511,
+        "crps_s2": 7.733,
+        "rmse_s2_near": 23.964,
+        "crps_s2_near": 11.168
+      },
+      {
+        "lead_day": 2,
+        "rmse_all": 23.015,
+        "r_all": 0.1743,
+        "bias_all": 14.513,
+        "crps_all": 11.523,
+        "spread_all": 16.952,
+        "spread_skill_ratio": 0.737,
+        "rmse_s2": 27.176,
+        "r_s2": 0.0532,
+        "crps_s2": 13.211,
+        "rmse_s2_near": 31.932,
+        "crps_s2_near": 15.942
+      },
+      {
+        "lead_day": 3,
+        "rmse_all": 31.099,
+        "r_all": 0.0516,
+        "bias_all": 20.961,
+        "crps_all": 15.735,
+        "spread_all": 21.978,
+        "spread_skill_ratio": 0.707,
+        "rmse_s2": 32.418,
+        "r_s2": -0.0079,
+        "crps_s2": 16.783,
+        "rmse_s2_near": 36.222,
+        "crps_s2_near": 18.814
+      },
+      {
+        "lead_day": 4,
+        "rmse_all": 38.011,
+        "r_all": -0.0023,
+        "bias_all": 26.381,
+        "crps_all": 19.196,
+        "spread_all": 26.54,
+        "spread_skill_ratio": 0.698,
+        "rmse_s2": 37.079,
+        "r_s2": -0.0581,
+        "crps_s2": 19.161,
+        "rmse_s2_near": 40.115,
+        "crps_s2_near": 20.881
+      },
+      {
+        "lead_day": 5,
+        "rmse_all": 42.64,
+        "r_all": -0.0378,
+        "bias_all": 30.228,
+        "crps_all": 21.792,
+        "spread_all": 29.429,
+        "spread_skill_ratio": 0.69,
+        "rmse_s2": 43.034,
+        "r_s2": -0.0598,
+        "crps_s2": 22.703,
+        "rmse_s2_near": 45.051,
+        "crps_s2_near": 24.013
+      },
+      {
+        "lead_day": 6,
+        "rmse_all": 45.991,
+        "r_all": -0.0643,
+        "bias_all": 33.237,
+        "crps_all": 23.564,
+        "spread_all": 32.389,
+        "spread_skill_ratio": 0.704,
+        "rmse_s2": 45.797,
+        "r_s2": -0.0866,
+        "crps_s2": 23.588,
+        "rmse_s2_near": 48.259,
+        "crps_s2_near": 25.062
+      },
+      {
+        "lead_day": 7,
+        "rmse_all": 47.372,
+        "r_all": -0.084,
+        "bias_all": 35.001,
+        "crps_all": 24.439,
+        "spread_all": 34.027,
+        "spread_skill_ratio": 0.718,
+        "rmse_s2": 46.834,
+        "r_s2": -0.1005,
+        "crps_s2": 24.368,
+        "rmse_s2_near": 49.16,
+        "crps_s2_near": 25.949
+      }
+    ],
+    "C2025_OL": [
+      {
+        "lead_day": 1,
+        "rmse_all": 38.372,
+        "r_all": -0.1088,
+        "bias_all": 28.606,
+        "crps_all": 19.535,
+        "spread_all": 33.569,
+        "spread_skill_ratio": 0.875,
+        "rmse_s2": 38.372,
+        "r_s2": -0.1088,
+        "crps_s2": 19.535,
+        "rmse_s2_near": 39.865,
+        "crps_s2_near": 19.535
+      },
+      {
+        "lead_day": 2,
+        "rmse_all": 39.029,
+        "r_all": -0.1162,
+        "bias_all": 29.697,
+        "crps_all": 20.086,
+        "spread_all": 34.774,
+        "spread_skill_ratio": 0.891,
+        "rmse_s2": 39.029,
+        "r_s2": -0.1162,
+        "crps_s2": 20.086,
+        "rmse_s2_near": 40.221,
+        "crps_s2_near": 19.877
+      },
+      {
+        "lead_day": 3,
+        "rmse_all": 37.939,
+        "r_all": -0.1335,
+        "bias_all": 28.241,
+        "crps_all": 19.09,
+        "spread_all": 34.558,
+        "spread_skill_ratio": 0.911,
+        "rmse_s2": 37.939,
+        "r_s2": -0.1335,
+        "crps_s2": 19.09,
+        "rmse_s2_near": 39.495,
+        "crps_s2_near": 19.164
+      },
+      {
+        "lead_day": 4,
+        "rmse_all": 38.936,
+        "r_all": -0.1113,
+        "bias_all": 29.323,
+        "crps_all": 19.869,
+        "spread_all": 34.146,
+        "spread_skill_ratio": 0.877,
+        "rmse_s2": 38.936,
+        "r_s2": -0.1113,
+        "crps_s2": 19.869,
+        "rmse_s2_near": 40.037,
+        "crps_s2_near": 19.711
+      },
+      {
+        "lead_day": 5,
+        "rmse_all": 39.0,
+        "r_all": -0.1285,
+        "bias_all": 29.449,
+        "crps_all": 19.682,
+        "spread_all": 35.684,
+        "spread_skill_ratio": 0.915,
+        "rmse_s2": 39.0,
+        "r_s2": -0.1285,
+        "crps_s2": 19.682,
+        "rmse_s2_near": 40.368,
+        "crps_s2_near": 19.844
+      },
+      {
+        "lead_day": 6,
+        "rmse_all": 38.084,
+        "r_all": -0.1138,
+        "bias_all": 28.53,
+        "crps_all": 19.291,
+        "spread_all": 33.87,
+        "spread_skill_ratio": 0.889,
+        "rmse_s2": 38.084,
+        "r_s2": -0.1138,
+        "crps_s2": 19.291,
+        "rmse_s2_near": 40.216,
+        "crps_s2_near": 19.602
+      },
+      {
+        "lead_day": 7,
+        "rmse_all": 39.582,
+        "r_all": -0.1302,
+        "bias_all": 30.069,
+        "crps_all": 20.217,
+        "spread_all": 35.337,
+        "spread_skill_ratio": 0.893,
+        "rmse_s2": 39.582,
+        "r_s2": -0.1302,
+        "crps_s2": 20.217,
+        "rmse_s2_near": 41.481,
+        "crps_s2_near": 20.487
+      }
+    ],
+    "C2025_DA_S2AB": [
+      {
+        "lead_day": 1,
+        "rmse_all": 32.529,
+        "r_all": 0.0304,
+        "bias_all": 21.427,
+        "crps_all": 15.608,
+        "spread_all": 28.029,
+        "spread_skill_ratio": 0.862,
+        "rmse_s2": 32.529,
+        "r_s2": 0.0304,
+        "crps_s2": 15.608,
+        "rmse_s2_near": 35.638,
+        "crps_s2_near": 16.735
+      },
+      {
+        "lead_day": 2,
+        "rmse_all": 32.863,
+        "r_all": 0.0185,
+        "bias_all": 21.905,
+        "crps_all": 15.738,
+        "spread_all": 29.068,
+        "spread_skill_ratio": 0.885,
+        "rmse_s2": 32.863,
+        "r_s2": 0.0185,
+        "crps_s2": 15.738,
+        "rmse_s2_near": 36.051,
+        "crps_s2_near": 16.975
+      },
+      {
+        "lead_day": 3,
+        "rmse_all": 32.222,
+        "r_all": 0.0245,
+        "bias_all": 20.991,
+        "crps_all": 15.327,
+        "spread_all": 28.355,
+        "spread_skill_ratio": 0.88,
+        "rmse_s2": 32.222,
+        "r_s2": 0.0245,
+        "crps_s2": 15.327,
+        "rmse_s2_near": 35.42,
+        "crps_s2_near": 16.537
+      },
+      {
+        "lead_day": 4,
+        "rmse_all": 35.364,
+        "r_all": -0.0069,
+        "bias_all": 25.625,
+        "crps_all": 17.834,
+        "spread_all": 31.387,
+        "spread_skill_ratio": 0.888,
+        "rmse_s2": 35.364,
+        "r_s2": -0.0069,
+        "crps_s2": 17.834,
+        "rmse_s2_near": 37.788,
+        "crps_s2_near": 18.464
+      },
+      {
+        "lead_day": 5,
+        "rmse_all": 35.369,
+        "r_all": -0.0431,
+        "bias_all": 25.412,
+        "crps_all": 17.671,
+        "spread_all": 31.86,
+        "spread_skill_ratio": 0.901,
+        "rmse_s2": 35.369,
+        "r_s2": -0.0431,
+        "crps_s2": 17.671,
+        "rmse_s2_near": 38.176,
+        "crps_s2_near": 18.388
+      },
+      {
+        "lead_day": 6,
+        "rmse_all": 37.222,
+        "r_all": -0.0965,
+        "bias_all": 27.184,
+        "crps_all": 18.885,
+        "spread_all": 32.133,
+        "spread_skill_ratio": 0.863,
+        "rmse_s2": 37.222,
+        "r_s2": -0.0965,
+        "crps_s2": 18.885,
+        "rmse_s2_near": 39.181,
+        "crps_s2_near": 19.04
+      },
+      {
+        "lead_day": 7,
+        "rmse_all": 38.467,
+        "r_all": -0.1075,
+        "bias_all": 28.455,
+        "crps_all": 19.492,
+        "spread_all": 33.716,
+        "spread_skill_ratio": 0.877,
+        "rmse_s2": 38.467,
+        "r_s2": -0.1075,
+        "crps_s2": 19.492,
+        "rmse_s2_near": 40.54,
+        "crps_s2_near": 19.952
+      }
+    ],
+    "C2025_DA_S2ABC": [
+      {
+        "lead_day": 1,
+        "rmse_all": 29.487,
+        "r_all": 0.0598,
+        "bias_all": 16.109,
+        "crps_all": 13.378,
+        "spread_all": 23.838,
+        "spread_skill_ratio": 0.808,
+        "rmse_s2": 29.487,
+        "r_s2": 0.0598,
+        "crps_s2": 13.378,
+        "rmse_s2_near": 34.191,
+        "crps_s2_near": 15.414
+      },
+      {
+        "lead_day": 2,
+        "rmse_all": 29.675,
+        "r_all": 0.0718,
+        "bias_all": 16.442,
+        "crps_all": 13.498,
+        "spread_all": 23.294,
+        "spread_skill_ratio": 0.785,
+        "rmse_s2": 29.675,
+        "r_s2": 0.0718,
+        "crps_s2": 13.498,
+        "rmse_s2_near": 34.235,
+        "crps_s2_near": 15.508
+      },
+      {
+        "lead_day": 3,
+        "rmse_all": 32.673,
+        "r_all": 0.0042,
+        "bias_all": 20.025,
+        "crps_all": 15.732,
+        "spread_all": 25.859,
+        "spread_skill_ratio": 0.791,
+        "rmse_s2": 32.673,
+        "r_s2": 0.0042,
+        "crps_s2": 15.732,
+        "rmse_s2_near": 36.589,
+        "crps_s2_near": 17.46
+      },
+      {
+        "lead_day": 4,
+        "rmse_all": 34.202,
+        "r_all": 0.0125,
+        "bias_all": 22.655,
+        "crps_all": 16.929,
+        "spread_all": 28.087,
+        "spread_skill_ratio": 0.821,
+        "rmse_s2": 34.202,
+        "r_s2": 0.0125,
+        "crps_s2": 16.929,
+        "rmse_s2_near": 37.769,
+        "crps_s2_near": 18.554
+      },
+      {
+        "lead_day": 5,
+        "rmse_all": 33.665,
+        "r_all": 0.0133,
+        "bias_all": 21.823,
+        "crps_all": 16.389,
+        "spread_all": 28.046,
+        "spread_skill_ratio": 0.833,
+        "rmse_s2": 33.665,
+        "r_s2": 0.0133,
+        "crps_s2": 16.389,
+        "rmse_s2_near": 37.206,
+        "crps_s2_near": 17.846
+      },
+      {
+        "lead_day": 6,
+        "rmse_all": 36.768,
+        "r_all": -0.0875,
+        "bias_all": 26.434,
+        "crps_all": 18.741,
+        "spread_all": 31.051,
+        "spread_skill_ratio": 0.844,
+        "rmse_s2": 36.768,
+        "r_s2": -0.0875,
+        "crps_s2": 18.741,
+        "rmse_s2_near": 40.655,
+        "crps_s2_near": 20.348
+      },
+      {
+        "lead_day": 7,
+        "rmse_all": 36.504,
+        "r_all": -0.0748,
+        "bias_all": 25.821,
+        "crps_all": 18.204,
+        "spread_all": 31.575,
+        "spread_skill_ratio": 0.865,
+        "rmse_s2": 36.504,
+        "r_s2": -0.0748,
+        "crps_s2": 18.204,
+        "rmse_s2_near": 39.876,
+        "crps_s2_near": 19.707
+      }
+    ]
+  },
+  "intake_warning_skill": {
+    "C2024_OL": {
+      "lead1": {
+        "threshold_ugl": 20.0,
+        "hits": 100,
+        "misses": 2,
+        "false_alarms": 75,
+        "correct_neg": 0,
+        "POD": 0.98,
+        "FAR": 0.429,
+        "POFD": 1.0,
+        "PSS": -0.02,
+        "CSI": 0.565,
+        "BS": 0.359,
+        "BSS": -0.47,
+        "ROC_AUC": 0.504,
+        "crps": 21.986,
+        "overall": {
+          "n": 177,
+          "rmse": 44.334,
+          "mae": 37.946,
+          "bias": 36.446,
+          "r": 0.2928,
+          "r2_corr": 0.0857,
+          "nse": -9.9084
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 36,
+            "rmse": 37.788,
+            "mae": 31.468,
+            "bias": 31.468,
+            "r": -0.5054,
+            "r2_corr": 0.2554,
+            "nse": -94.02
+          },
+          "I2_Shazhu": {
+            "n": 34,
+            "rmse": 55.587,
+            "mae": 50.834,
+            "bias": 50.834,
+            "r": -0.1735,
+            "r2_corr": 0.0301,
+            "nse": -7620.1128
+          },
+          "I3_Zhushan": {
+            "n": 36,
+            "rmse": 43.697,
+            "mae": 36.504,
+            "bias": 30.449,
+            "r": -0.658,
+            "r2_corr": 0.433,
+            "nse": -7.9995
+          },
+          "I4_Yixing": {
+            "n": 36,
+            "rmse": 32.109,
+            "mae": 25.545,
+            "bias": 25.336,
+            "r": -0.3274,
+            "r2_corr": 0.1072,
+            "nse": -92.425
+          },
+          "I5_Xidong": {
+            "n": 35,
+            "rmse": 49.445,
+            "mae": 46.326,
+            "bias": 45.186,
+            "r": 0.5134,
+            "r2_corr": 0.2636,
+            "nse": -61.3493
+          }
+        }
+      },
+      "lead3": {
+        "threshold_ugl": 20.0,
+        "hits": 97,
+        "misses": 1,
+        "false_alarms": 69,
+        "correct_neg": 0,
+        "POD": 0.99,
+        "FAR": 0.416,
+        "POFD": 1.0,
+        "PSS": -0.01,
+        "CSI": 0.581,
+        "BS": 0.3371,
+        "BSS": -0.39,
+        "ROC_AUC": 0.55,
+        "crps": 22.342,
+        "overall": {
+          "n": 167,
+          "rmse": 45.626,
+          "mae": 38.794,
+          "bias": 37.431,
+          "r": 0.2912,
+          "r2_corr": 0.0848,
+          "nse": -10.3281
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 34,
+            "rmse": 41.781,
+            "mae": 34.167,
+            "bias": 33.959,
+            "r": -0.5068,
+            "r2_corr": 0.2568,
+            "nse": -110.6293
+          },
+          "I2_Shazhu": {
+            "n": 32,
+            "rmse": 56.037,
+            "mae": 51.522,
+            "bias": 51.522,
+            "r": -0.1179,
+            "r2_corr": 0.0139,
+            "nse": -7291.6195
+          },
+          "I3_Zhushan": {
+            "n": 34,
+            "rmse": 42.891,
+            "mae": 34.317,
+            "bias": 27.88,
+            "r": -0.5721,
+            "r2_corr": 0.3273,
+            "nse": -7.6559
+          },
+          "I4_Yixing": {
+            "n": 34,
+            "rmse": 33.455,
+            "mae": 26.199,
+            "bias": 26.146,
+            "r": -0.229,
+            "r2_corr": 0.0525,
+            "nse": -99.9635
+          },
+          "I5_Xidong": {
+            "n": 33,
+            "rmse": 51.41,
+            "mae": 48.81,
+            "bias": 48.81,
+            "r": 0.4493,
+            "r2_corr": 0.2018,
+            "nse": -64.8638
+          }
+        }
+      },
+      "lead5": {
+        "threshold_ugl": 20.0,
+        "hits": 93,
+        "misses": 1,
+        "false_alarms": 62,
+        "correct_neg": 1,
+        "POD": 0.989,
+        "FAR": 0.4,
+        "POFD": 0.984,
+        "PSS": 0.005,
+        "CSI": 0.596,
+        "BS": 0.3176,
+        "BSS": -0.322,
+        "ROC_AUC": 0.574,
+        "crps": 21.505,
+        "overall": {
+          "n": 157,
+          "rmse": 44.376,
+          "mae": 37.401,
+          "bias": 35.619,
+          "r": 0.2865,
+          "r2_corr": 0.0821,
+          "nse": -9.4915
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 32,
+            "rmse": 42.525,
+            "mae": 33.505,
+            "bias": 33.062,
+            "r": -0.4877,
+            "r2_corr": 0.2378,
+            "nse": -109.9014
+          },
+          "I2_Shazhu": {
+            "n": 30,
+            "rmse": 54.469,
+            "mae": 49.097,
+            "bias": 49.097,
+            "r": -0.1896,
+            "r2_corr": 0.036,
+            "nse": -6466.3743
+          },
+          "I3_Zhushan": {
+            "n": 32,
+            "rmse": 41.61,
+            "mae": 32.998,
+            "bias": 24.864,
+            "r": -0.585,
+            "r2_corr": 0.3423,
+            "nse": -7.1938
+          },
+          "I4_Yixing": {
+            "n": 32,
+            "rmse": 30.488,
+            "mae": 24.524,
+            "bias": 24.357,
+            "r": -0.1106,
+            "r2_corr": 0.0122,
+            "nse": -83.1567
+          },
+          "I5_Xidong": {
+            "n": 31,
+            "rmse": 49.885,
+            "mae": 47.94,
+            "bias": 47.94,
+            "r": 0.3783,
+            "r2_corr": 0.1431,
+            "nse": -59.9599
+          }
+        }
+      }
+    },
+    "C2024_DA_MOD": {
+      "lead1": {
+        "threshold_ugl": 20.0,
+        "hits": 94,
+        "misses": 8,
+        "false_alarms": 55,
+        "correct_neg": 20,
+        "POD": 0.922,
+        "FAR": 0.369,
+        "POFD": 0.733,
+        "PSS": 0.188,
+        "CSI": 0.599,
+        "BS": 0.2228,
+        "BSS": 0.088,
+        "ROC_AUC": 0.739,
+        "crps": 6.4,
+        "overall": {
+          "n": 177,
+          "rmse": 12.642,
+          "mae": 10.112,
+          "bias": 5.068,
+          "r": 0.6835,
+          "r2_corr": 0.4672,
+          "nse": 0.113
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 36,
+            "rmse": 8.561,
+            "mae": 6.446,
+            "bias": 0.949,
+            "r": -0.3601,
+            "r2_corr": 0.1297,
+            "nse": -3.8772
+          },
+          "I2_Shazhu": {
+            "n": 34,
+            "rmse": 11.741,
+            "mae": 10.068,
+            "bias": 9.253,
+            "r": -0.297,
+            "r2_corr": 0.0882,
+            "nse": -339.0006
+          },
+          "I3_Zhushan": {
+            "n": 36,
+            "rmse": 15.036,
+            "mae": 12.077,
+            "bias": -4.838,
+            "r": 0.2583,
+            "r2_corr": 0.0667,
+            "nse": -0.0656
+          },
+          "I4_Yixing": {
+            "n": 36,
+            "rmse": 9.64,
+            "mae": 7.818,
+            "bias": 7.375,
+            "r": 0.1768,
+            "r2_corr": 0.0313,
+            "nse": -7.4203
+          },
+          "I5_Xidong": {
+            "n": 35,
+            "rmse": 16.457,
+            "mae": 14.265,
+            "bias": 13.052,
+            "r": 0.5247,
+            "r2_corr": 0.2753,
+            "nse": -5.9065
+          }
+        }
+      },
+      "lead3": {
+        "threshold_ugl": 20.0,
+        "hits": 91,
+        "misses": 7,
+        "false_alarms": 55,
+        "correct_neg": 14,
+        "POD": 0.929,
+        "FAR": 0.377,
+        "POFD": 0.797,
+        "PSS": 0.131,
+        "CSI": 0.595,
+        "BS": 0.2991,
+        "BSS": -0.234,
+        "ROC_AUC": 0.605,
+        "crps": 12.849,
+        "overall": {
+          "n": 167,
+          "rmse": 26.664,
+          "mae": 21.602,
+          "bias": 17.203,
+          "r": 0.5334,
+          "r2_corr": 0.2845,
+          "nse": -2.8687
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 34,
+            "rmse": 17.453,
+            "mae": 14.201,
+            "bias": 9.639,
+            "r": -0.2633,
+            "r2_corr": 0.0693,
+            "nse": -18.4779
+          },
+          "I2_Shazhu": {
+            "n": 32,
+            "rmse": 28.188,
+            "mae": 22.937,
+            "bias": 22.608,
+            "r": -0.1755,
+            "r2_corr": 0.0308,
+            "nse": -1844.2885
+          },
+          "I3_Zhushan": {
+            "n": 34,
+            "rmse": 20.535,
+            "mae": 17.528,
+            "bias": 1.103,
+            "r": -0.3626,
+            "r2_corr": 0.1315,
+            "nse": -0.9842
+          },
+          "I4_Yixing": {
+            "n": 34,
+            "rmse": 18.641,
+            "mae": 15.841,
+            "bias": 15.528,
+            "r": -0.0264,
+            "r2_corr": 0.0007,
+            "nse": -30.3476
+          },
+          "I5_Xidong": {
+            "n": 33,
+            "rmse": 41.486,
+            "mae": 38.067,
+            "bias": 38.067,
+            "r": 0.4463,
+            "r2_corr": 0.1992,
+            "nse": -41.8899
+          }
+        }
+      },
+      "lead5": {
+        "threshold_ugl": 20.0,
+        "hits": 89,
+        "misses": 5,
+        "false_alarms": 59,
+        "correct_neg": 4,
+        "POD": 0.947,
+        "FAR": 0.399,
+        "POFD": 0.937,
+        "PSS": 0.01,
+        "CSI": 0.582,
+        "BS": 0.3067,
+        "BSS": -0.277,
+        "ROC_AUC": 0.586,
+        "crps": 16.993,
+        "overall": {
+          "n": 157,
+          "rmse": 34.974,
+          "mae": 28.624,
+          "bias": 24.694,
+          "r": 0.507,
+          "r2_corr": 0.2571,
+          "nse": -5.5169
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 32,
+            "rmse": 24.81,
+            "mae": 18.837,
+            "bias": 16.087,
+            "r": -0.3161,
+            "r2_corr": 0.0999,
+            "nse": -36.7501
+          },
+          "I2_Shazhu": {
+            "n": 30,
+            "rmse": 36.776,
+            "mae": 29.863,
+            "bias": 29.863,
+            "r": -0.1588,
+            "r2_corr": 0.0252,
+            "nse": -2947.1156
+          },
+          "I3_Zhushan": {
+            "n": 32,
+            "rmse": 25.59,
+            "mae": 22.315,
+            "bias": 5.953,
+            "r": -0.4832,
+            "r2_corr": 0.2335,
+            "nse": -2.099
+          },
+          "I4_Yixing": {
+            "n": 32,
+            "rmse": 22.179,
+            "mae": 19.214,
+            "bias": 19.042,
+            "r": 0.0031,
+            "r2_corr": 0.0,
+            "nse": -43.5331
+          },
+          "I5_Xidong": {
+            "n": 31,
+            "rmse": 55.38,
+            "mae": 53.757,
+            "bias": 53.757,
+            "r": 0.5107,
+            "r2_corr": 0.2608,
+            "nse": -74.1302
+          }
+        }
+      }
+    },
+    "C2024_DA_S2": {
+      "lead1": {
+        "threshold_ugl": 20.0,
+        "hits": 84,
+        "misses": 18,
+        "false_alarms": 62,
+        "correct_neg": 13,
+        "POD": 0.824,
+        "FAR": 0.425,
+        "POFD": 0.827,
+        "PSS": -0.003,
+        "CSI": 0.512,
+        "BS": 0.3267,
+        "BSS": -0.338,
+        "ROC_AUC": 0.645,
+        "crps": 13.622,
+        "overall": {
+          "n": 177,
+          "rmse": 27.934,
+          "mae": 22.695,
+          "bias": 17.158,
+          "r": 0.4114,
+          "r2_corr": 0.1692,
+          "nse": -3.3308
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 36,
+            "rmse": 21.135,
+            "mae": 17.134,
+            "bias": 12.87,
+            "r": -0.1434,
+            "r2_corr": 0.0206,
+            "nse": -28.7247
+          },
+          "I2_Shazhu": {
+            "n": 34,
+            "rmse": 28.314,
+            "mae": 23.726,
+            "bias": 23.726,
+            "r": -0.091,
+            "r2_corr": 0.0083,
+            "nse": -1976.3219
+          },
+          "I3_Zhushan": {
+            "n": 36,
+            "rmse": 33.043,
+            "mae": 27.611,
+            "bias": 7.241,
+            "r": -0.3782,
+            "r2_corr": 0.143,
+            "nse": -4.146
+          },
+          "I4_Yixing": {
+            "n": 36,
+            "rmse": 16.147,
+            "mae": 13.255,
+            "bias": 11.937,
+            "r": -0.14,
+            "r2_corr": 0.0196,
+            "nse": -22.6264
+          },
+          "I5_Xidong": {
+            "n": 35,
+            "rmse": 36.287,
+            "mae": 32.064,
+            "bias": 30.759,
+            "r": 0.1173,
+            "r2_corr": 0.0138,
+            "nse": -32.5795
+          }
+        }
+      },
+      "lead3": {
+        "threshold_ugl": 20.0,
+        "hits": 87,
+        "misses": 11,
+        "false_alarms": 61,
+        "correct_neg": 8,
+        "POD": 0.888,
+        "FAR": 0.412,
+        "POFD": 0.884,
+        "PSS": 0.004,
+        "CSI": 0.547,
+        "BS": 0.3413,
+        "BSS": -0.408,
+        "ROC_AUC": 0.567,
+        "crps": 16.686,
+        "overall": {
+          "n": 167,
+          "rmse": 34.047,
+          "mae": 28.563,
+          "bias": 24.213,
+          "r": 0.4223,
+          "r2_corr": 0.1783,
+          "nse": -5.3078
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 34,
+            "rmse": 28.492,
+            "mae": 22.529,
+            "bias": 19.337,
+            "r": -0.3057,
+            "r2_corr": 0.0934,
+            "nse": -50.9139
+          },
+          "I2_Shazhu": {
+            "n": 32,
+            "rmse": 37.243,
+            "mae": 32.711,
+            "bias": 32.711,
+            "r": -0.2108,
+            "r2_corr": 0.0444,
+            "nse": -3220.2282
+          },
+          "I3_Zhushan": {
+            "n": 34,
+            "rmse": 32.733,
+            "mae": 27.796,
+            "bias": 10.184,
+            "r": -0.4496,
+            "r2_corr": 0.2022,
+            "nse": -4.0413
+          },
+          "I4_Yixing": {
+            "n": 34,
+            "rmse": 19.866,
+            "mae": 16.269,
+            "bias": 15.708,
+            "r": -0.146,
+            "r2_corr": 0.0213,
+            "nse": -34.6021
+          },
+          "I5_Xidong": {
+            "n": 33,
+            "rmse": 46.629,
+            "mae": 44.213,
+            "bias": 44.213,
+            "r": 0.2744,
+            "r2_corr": 0.0753,
+            "nse": -53.1841
+          }
+        }
+      },
+      "lead5": {
+        "threshold_ugl": 20.0,
+        "hits": 90,
+        "misses": 4,
+        "false_alarms": 62,
+        "correct_neg": 1,
+        "POD": 0.957,
+        "FAR": 0.408,
+        "POFD": 0.984,
+        "PSS": -0.027,
+        "CSI": 0.577,
+        "BS": 0.3224,
+        "BSS": -0.342,
+        "ROC_AUC": 0.569,
+        "crps": 18.496,
+        "overall": {
+          "n": 157,
+          "rmse": 37.954,
+          "mae": 31.533,
+          "bias": 27.67,
+          "r": 0.3804,
+          "r2_corr": 0.1447,
+          "nse": -6.6748
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 32,
+            "rmse": 32.064,
+            "mae": 24.037,
+            "bias": 22.563,
+            "r": -0.3561,
+            "r2_corr": 0.1268,
+            "nse": -62.0515
+          },
+          "I2_Shazhu": {
+            "n": 30,
+            "rmse": 44.983,
+            "mae": 38.702,
+            "bias": 38.702,
+            "r": -0.1743,
+            "r2_corr": 0.0304,
+            "nse": -4409.8721
+          },
+          "I3_Zhushan": {
+            "n": 32,
+            "rmse": 33.476,
+            "mae": 27.967,
+            "bias": 11.151,
+            "r": -0.5844,
+            "r2_corr": 0.3415,
+            "nse": -4.3035
+          },
+          "I4_Yixing": {
+            "n": 32,
+            "rmse": 23.113,
+            "mae": 18.681,
+            "bias": 18.016,
+            "r": -0.2907,
+            "r2_corr": 0.0845,
+            "nse": -47.3666
+          },
+          "I5_Xidong": {
+            "n": 31,
+            "rmse": 50.674,
+            "mae": 49.283,
+            "bias": 49.283,
+            "r": 0.5535,
+            "r2_corr": 0.3064,
+            "nse": -61.904
+          }
+        }
+      }
+    },
+    "C2024_DA_S2MOD": {
+      "lead1": {
+        "threshold_ugl": 20.0,
+        "hits": 88,
+        "misses": 14,
+        "false_alarms": 53,
+        "correct_neg": 22,
+        "POD": 0.863,
+        "FAR": 0.376,
+        "POFD": 0.707,
+        "PSS": 0.156,
+        "CSI": 0.568,
+        "BS": 0.2267,
+        "BSS": 0.072,
+        "ROC_AUC": 0.747,
+        "crps": 6.498,
+        "overall": {
+          "n": 177,
+          "rmse": 12.735,
+          "mae": 10.123,
+          "bias": 5.165,
+          "r": 0.6615,
+          "r2_corr": 0.4376,
+          "nse": 0.1
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 36,
+            "rmse": 9.102,
+            "mae": 7.129,
+            "bias": 2.36,
+            "r": -0.2976,
+            "r2_corr": 0.0886,
+            "nse": -4.5125
+          },
+          "I2_Shazhu": {
+            "n": 34,
+            "rmse": 11.078,
+            "mae": 9.558,
+            "bias": 8.871,
+            "r": -0.2493,
+            "r2_corr": 0.0621,
+            "nse": -301.6938
+          },
+          "I3_Zhushan": {
+            "n": 36,
+            "rmse": 16.81,
+            "mae": 13.296,
+            "bias": -4.708,
+            "r": -0.0246,
+            "r2_corr": 0.0006,
+            "nse": -0.3318
+          },
+          "I4_Yixing": {
+            "n": 36,
+            "rmse": 9.299,
+            "mae": 7.925,
+            "bias": 7.194,
+            "r": 0.2093,
+            "r2_corr": 0.0438,
+            "nse": -6.8358
+          },
+          "I5_Xidong": {
+            "n": 35,
+            "rmse": 15.366,
+            "mae": 12.747,
+            "bias": 12.516,
+            "r": 0.3363,
+            "r2_corr": 0.1131,
+            "nse": -5.0211
+          }
+        }
+      },
+      "lead3": {
+        "threshold_ugl": 20.0,
+        "hits": 87,
+        "misses": 11,
+        "false_alarms": 58,
+        "correct_neg": 11,
+        "POD": 0.888,
+        "FAR": 0.4,
+        "POFD": 0.841,
+        "PSS": 0.047,
+        "CSI": 0.558,
+        "BS": 0.3046,
+        "BSS": -0.256,
+        "ROC_AUC": 0.609,
+        "crps": 13.069,
+        "overall": {
+          "n": 167,
+          "rmse": 25.996,
+          "mae": 21.367,
+          "bias": 16.699,
+          "r": 0.5242,
+          "r2_corr": 0.2748,
+          "nse": -2.6772
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 34,
+            "rmse": 18.283,
+            "mae": 14.367,
+            "bias": 10.341,
+            "r": -0.3865,
+            "r2_corr": 0.1494,
+            "nse": -20.3759
+          },
+          "I2_Shazhu": {
+            "n": 32,
+            "rmse": 27.816,
+            "mae": 22.792,
+            "bias": 22.607,
+            "r": -0.1651,
+            "r2_corr": 0.0273,
+            "nse": -1795.8383
+          },
+          "I3_Zhushan": {
+            "n": 34,
+            "rmse": 20.591,
+            "mae": 17.945,
+            "bias": -0.357,
+            "r": -0.4349,
+            "r2_corr": 0.1891,
+            "nse": -0.9949
+          },
+          "I4_Yixing": {
+            "n": 34,
+            "rmse": 16.58,
+            "mae": 14.458,
+            "bias": 14.029,
+            "r": -0.1552,
+            "r2_corr": 0.0241,
+            "nse": -23.7969
+          },
+          "I5_Xidong": {
+            "n": 33,
+            "rmse": 40.064,
+            "mae": 37.843,
+            "bias": 37.843,
+            "r": 0.3362,
+            "r2_corr": 0.1131,
+            "nse": -38.9999
+          }
+        }
+      },
+      "lead5": {
+        "threshold_ugl": 20.0,
+        "hits": 86,
+        "misses": 8,
+        "false_alarms": 59,
+        "correct_neg": 4,
+        "POD": 0.915,
+        "FAR": 0.407,
+        "POFD": 0.937,
+        "PSS": -0.022,
+        "CSI": 0.562,
+        "BS": 0.3091,
+        "BSS": -0.286,
+        "ROC_AUC": 0.572,
+        "crps": 16.95,
+        "overall": {
+          "n": 157,
+          "rmse": 34.356,
+          "mae": 28.155,
+          "bias": 24.062,
+          "r": 0.4688,
+          "r2_corr": 0.2198,
+          "nse": -5.2885
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 32,
+            "rmse": 24.749,
+            "mae": 18.487,
+            "bias": 16.346,
+            "r": -0.3052,
+            "r2_corr": 0.0931,
+            "nse": -36.5643
+          },
+          "I2_Shazhu": {
+            "n": 30,
+            "rmse": 39.772,
+            "mae": 32.473,
+            "bias": 32.473,
+            "r": -0.2088,
+            "r2_corr": 0.0436,
+            "nse": -3447.011
+          },
+          "I3_Zhushan": {
+            "n": 32,
+            "rmse": 24.831,
+            "mae": 22.07,
+            "bias": 4.152,
+            "r": -0.4716,
+            "r2_corr": 0.2224,
+            "nse": -1.918
+          },
+          "I4_Yixing": {
+            "n": 32,
+            "rmse": 21.912,
+            "mae": 18.863,
+            "bias": 18.841,
+            "r": -0.0888,
+            "r2_corr": 0.0079,
+            "nse": -42.4709
+          },
+          "I5_Xidong": {
+            "n": 31,
+            "rmse": 51.794,
+            "mae": 49.83,
+            "bias": 49.83,
+            "r": 0.5554,
+            "r2_corr": 0.3085,
+            "nse": -64.7156
+          }
+        }
+      }
+    },
+    "C2025_OL": {
+      "lead1": {
+        "threshold_ugl": 20.0,
+        "hits": 18,
+        "misses": 0,
+        "false_alarms": 12,
+        "correct_neg": 0,
+        "POD": 1.0,
+        "FAR": 0.4,
+        "POFD": 1.0,
+        "PSS": 0.0,
+        "CSI": 0.6,
+        "BS": 0.2811,
+        "BSS": -0.171,
+        "ROC_AUC": 0.669,
+        "crps": 19.586,
+        "overall": {
+          "n": 30,
+          "rmse": 39.853,
+          "mae": 31.376,
+          "bias": 13.173,
+          "r": 0.126,
+          "r2_corr": 0.0159,
+          "nse": -0.3712
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 6,
+            "rmse": 22.934,
+            "mae": 22.537,
+            "bias": 22.537,
+            "r": 0.463,
+            "r2_corr": 0.2143,
+            "nse": -30.4685
+          },
+          "I2_Shazhu": {
+            "n": 6,
+            "rmse": 39.245,
+            "mae": 37.599,
+            "bias": 37.599,
+            "r": -0.5565,
+            "r2_corr": 0.3096,
+            "nse": -339.9628
+          },
+          "I3_Zhushan": {
+            "n": 6,
+            "rmse": 64.143,
+            "mae": 49.667,
+            "bias": -28.468,
+            "r": -0.5016,
+            "r2_corr": 0.2516,
+            "nse": -0.494
+          },
+          "I4_Yixing": {
+            "n": 6,
+            "rmse": 18.852,
+            "mae": 13.707,
+            "bias": 0.828,
+            "r": -0.5396,
+            "r2_corr": 0.2911,
+            "nse": -0.3577
+          },
+          "I5_Xidong": {
+            "n": 6,
+            "rmse": 37.488,
+            "mae": 33.368,
+            "bias": 33.368,
+            "r": 0.208,
+            "r2_corr": 0.0433,
+            "nse": -857.2018
+          }
+        }
+      },
+      "lead3": {
+        "threshold_ugl": 20.0,
+        "hits": 17,
+        "misses": 1,
+        "false_alarms": 12,
+        "correct_neg": 0,
+        "POD": 0.944,
+        "FAR": 0.414,
+        "POFD": 1.0,
+        "PSS": -0.056,
+        "CSI": 0.567,
+        "BS": 0.293,
+        "BSS": -0.221,
+        "ROC_AUC": 0.623,
+        "crps": 19.831,
+        "overall": {
+          "n": 30,
+          "rmse": 40.587,
+          "mae": 31.577,
+          "bias": 12.373,
+          "r": 0.0431,
+          "r2_corr": 0.0019,
+          "nse": -0.4222
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 6,
+            "rmse": 23.544,
+            "mae": 22.741,
+            "bias": 22.741,
+            "r": 0.2753,
+            "r2_corr": 0.0758,
+            "nse": -32.1644
+          },
+          "I2_Shazhu": {
+            "n": 6,
+            "rmse": 39.069,
+            "mae": 37.009,
+            "bias": 37.009,
+            "r": -0.5458,
+            "r2_corr": 0.2979,
+            "nse": -336.9133
+          },
+          "I3_Zhushan": {
+            "n": 6,
+            "rmse": 67.068,
+            "mae": 52.124,
+            "bias": -30.797,
+            "r": -0.7371,
+            "r2_corr": 0.5433,
+            "nse": -0.6334
+          },
+          "I4_Yixing": {
+            "n": 6,
+            "rmse": 20.417,
+            "mae": 16.099,
+            "bias": 3.003,
+            "r": -0.71,
+            "r2_corr": 0.5041,
+            "nse": -0.5926
+          },
+          "I5_Xidong": {
+            "n": 6,
+            "rmse": 35.227,
+            "mae": 29.911,
+            "bias": 29.911,
+            "r": -0.0686,
+            "r2_corr": 0.0047,
+            "nse": -756.8078
+          }
+        }
+      },
+      "lead5": {
+        "threshold_ugl": 20.0,
+        "hits": 18,
+        "misses": 0,
+        "false_alarms": 12,
+        "correct_neg": 0,
+        "POD": 1.0,
+        "FAR": 0.4,
+        "POFD": 1.0,
+        "PSS": 0.0,
+        "CSI": 0.6,
+        "BS": 0.3165,
+        "BSS": -0.319,
+        "ROC_AUC": 0.616,
+        "crps": 20.739,
+        "overall": {
+          "n": 30,
+          "rmse": 42.113,
+          "mae": 33.891,
+          "bias": 14.803,
+          "r": -0.0072,
+          "r2_corr": 0.0001,
+          "nse": -0.5312
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 6,
+            "rmse": 25.547,
+            "mae": 23.369,
+            "bias": 23.369,
+            "r": -0.3575,
+            "r2_corr": 0.1278,
+            "nse": -38.0473
+          },
+          "I2_Shazhu": {
+            "n": 6,
+            "rmse": 37.743,
+            "mae": 37.185,
+            "bias": 37.185,
+            "r": -0.1585,
+            "r2_corr": 0.0251,
+            "nse": -314.3625
+          },
+          "I3_Zhushan": {
+            "n": 6,
+            "rmse": 69.899,
+            "mae": 58.636,
+            "bias": -23.44,
+            "r": -0.7898,
+            "r2_corr": 0.6238,
+            "nse": -0.7742
+          },
+          "I4_Yixing": {
+            "n": 6,
+            "rmse": 26.69,
+            "mae": 22.045,
+            "bias": 8.678,
+            "r": -0.5992,
+            "r2_corr": 0.3591,
+            "nse": -1.7215
+          },
+          "I5_Xidong": {
+            "n": 6,
+            "rmse": 34.525,
+            "mae": 28.222,
+            "bias": 28.222,
+            "r": 0.1793,
+            "r2_corr": 0.0321,
+            "nse": -726.9295
+          }
+        }
+      }
+    },
+    "C2025_DA_S2AB": {
+      "lead1": {
+        "threshold_ugl": 20.0,
+        "hits": 16,
+        "misses": 2,
+        "false_alarms": 12,
+        "correct_neg": 0,
+        "POD": 0.889,
+        "FAR": 0.429,
+        "POFD": 1.0,
+        "PSS": -0.111,
+        "CSI": 0.533,
+        "BS": 0.2916,
+        "BSS": -0.215,
+        "ROC_AUC": 0.618,
+        "crps": 18.313,
+        "overall": {
+          "n": 30,
+          "rmse": 37.551,
+          "mae": 28.569,
+          "bias": 10.308,
+          "r": 0.2136,
+          "r2_corr": 0.0456,
+          "nse": -0.2174
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 6,
+            "rmse": 22.69,
+            "mae": 19.754,
+            "bias": 19.754,
+            "r": -0.1406,
+            "r2_corr": 0.0198,
+            "nse": -29.8033
+          },
+          "I2_Shazhu": {
+            "n": 6,
+            "rmse": 32.666,
+            "mae": 30.838,
+            "bias": 30.838,
+            "r": 0.25,
+            "r2_corr": 0.0625,
+            "nse": -235.2238
+          },
+          "I3_Zhushan": {
+            "n": 6,
+            "rmse": 63.802,
+            "mae": 51.194,
+            "bias": -25.672,
+            "r": -0.0779,
+            "r2_corr": 0.0061,
+            "nse": -0.4782
+          },
+          "I4_Yixing": {
+            "n": 6,
+            "rmse": 20.521,
+            "mae": 15.596,
+            "bias": 2.423,
+            "r": -0.589,
+            "r2_corr": 0.3469,
+            "nse": -0.6088
+          },
+          "I5_Xidong": {
+            "n": 6,
+            "rmse": 31.255,
+            "mae": 25.462,
+            "bias": 24.196,
+            "r": 0.458,
+            "r2_corr": 0.2097,
+            "nse": -595.557
+          }
+        }
+      },
+      "lead3": {
+        "threshold_ugl": 20.0,
+        "hits": 16,
+        "misses": 2,
+        "false_alarms": 12,
+        "correct_neg": 0,
+        "POD": 0.889,
+        "FAR": 0.429,
+        "POFD": 1.0,
+        "PSS": -0.111,
+        "CSI": 0.533,
+        "BS": 0.2928,
+        "BSS": -0.22,
+        "ROC_AUC": 0.646,
+        "crps": 17.891,
+        "overall": {
+          "n": 30,
+          "rmse": 38.307,
+          "mae": 28.437,
+          "bias": 9.652,
+          "r": 0.1763,
+          "r2_corr": 0.0311,
+          "nse": -0.2669
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 6,
+            "rmse": 22.136,
+            "mae": 19.559,
+            "bias": 18.917,
+            "r": -0.2412,
+            "r2_corr": 0.0582,
+            "nse": -28.318
+          },
+          "I2_Shazhu": {
+            "n": 6,
+            "rmse": 30.442,
+            "mae": 28.533,
+            "bias": 28.533,
+            "r": -0.0526,
+            "r2_corr": 0.0028,
+            "nse": -204.1561
+          },
+          "I3_Zhushan": {
+            "n": 6,
+            "rmse": 66.45,
+            "mae": 53.307,
+            "bias": -26.72,
+            "r": -0.202,
+            "r2_corr": 0.0408,
+            "nse": -0.6035
+          },
+          "I4_Yixing": {
+            "n": 6,
+            "rmse": 20.619,
+            "mae": 15.815,
+            "bias": 2.558,
+            "r": -0.5374,
+            "r2_corr": 0.2888,
+            "nse": -0.6243
+          },
+          "I5_Xidong": {
+            "n": 6,
+            "rmse": 32.857,
+            "mae": 24.97,
+            "bias": 24.97,
+            "r": 0.3923,
+            "r2_corr": 0.1539,
+            "nse": -658.2773
+          }
+        }
+      },
+      "lead5": {
+        "threshold_ugl": 20.0,
+        "hits": 18,
+        "misses": 0,
+        "false_alarms": 12,
+        "correct_neg": 0,
+        "POD": 1.0,
+        "FAR": 0.4,
+        "POFD": 1.0,
+        "PSS": 0.0,
+        "CSI": 0.6,
+        "BS": 0.3153,
+        "BSS": -0.314,
+        "ROC_AUC": 0.597,
+        "crps": 19.378,
+        "overall": {
+          "n": 30,
+          "rmse": 40.756,
+          "mae": 32.387,
+          "bias": 14.534,
+          "r": 0.1024,
+          "r2_corr": 0.0105,
+          "nse": -0.4341
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 6,
+            "rmse": 26.364,
+            "mae": 23.434,
+            "bias": 23.434,
+            "r": -0.4016,
+            "r2_corr": 0.1613,
+            "nse": -40.587
+          },
+          "I2_Shazhu": {
+            "n": 6,
+            "rmse": 33.523,
+            "mae": 32.343,
+            "bias": 32.343,
+            "r": -0.4098,
+            "r2_corr": 0.1679,
+            "nse": -247.7845
+          },
+          "I3_Zhushan": {
+            "n": 6,
+            "rmse": 68.349,
+            "mae": 56.65,
+            "bias": -19.29,
+            "r": -0.5935,
+            "r2_corr": 0.3523,
+            "nse": -0.6964
+          },
+          "I4_Yixing": {
+            "n": 6,
+            "rmse": 25.777,
+            "mae": 20.49,
+            "bias": 7.166,
+            "r": -0.538,
+            "r2_corr": 0.2894,
+            "nse": -1.5386
+          },
+          "I5_Xidong": {
+            "n": 6,
+            "rmse": 33.917,
+            "mae": 29.019,
+            "bias": 29.019,
+            "r": 0.4265,
+            "r2_corr": 0.1819,
+            "nse": -701.513
+          }
+        }
+      }
+    },
+    "C2025_DA_S2ABC": {
+      "lead1": {
+        "threshold_ugl": 20.0,
+        "hits": 16,
+        "misses": 2,
+        "false_alarms": 12,
+        "correct_neg": 0,
+        "POD": 0.889,
+        "FAR": 0.429,
+        "POFD": 1.0,
+        "PSS": -0.111,
+        "CSI": 0.533,
+        "BS": 0.3389,
+        "BSS": -0.412,
+        "ROC_AUC": 0.463,
+        "crps": 18.893,
+        "overall": {
+          "n": 30,
+          "rmse": 39.562,
+          "mae": 27.347,
+          "bias": 5.62,
+          "r": 0.1182,
+          "r2_corr": 0.014,
+          "nse": -0.3513
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 6,
+            "rmse": 18.239,
+            "mae": 15.593,
+            "bias": 15.025,
+            "r": -0.5046,
+            "r2_corr": 0.2546,
+            "nse": -18.9023
+          },
+          "I2_Shazhu": {
+            "n": 6,
+            "rmse": 26.977,
+            "mae": 25.036,
+            "bias": 25.036,
+            "r": -0.5012,
+            "r2_corr": 0.2512,
+            "nse": -160.1188
+          },
+          "I3_Zhushan": {
+            "n": 6,
+            "rmse": 76.799,
+            "mae": 62.05,
+            "bias": -20.533,
+            "r": -0.3332,
+            "r2_corr": 0.111,
+            "nse": -1.1418
+          },
+          "I4_Yixing": {
+            "n": 6,
+            "rmse": 20.959,
+            "mae": 16.688,
+            "bias": -1.159,
+            "r": -0.3572,
+            "r2_corr": 0.1276,
+            "nse": -0.6783
+          },
+          "I5_Xidong": {
+            "n": 6,
+            "rmse": 20.691,
+            "mae": 17.367,
+            "bias": 9.731,
+            "r": 0.1635,
+            "r2_corr": 0.0267,
+            "nse": -260.442
+          }
+        }
+      },
+      "lead3": {
+        "threshold_ugl": 20.0,
+        "hits": 17,
+        "misses": 1,
+        "false_alarms": 12,
+        "correct_neg": 0,
+        "POD": 0.944,
+        "FAR": 0.414,
+        "POFD": 1.0,
+        "PSS": -0.056,
+        "CSI": 0.567,
+        "BS": 0.3248,
+        "BSS": -0.353,
+        "ROC_AUC": 0.5,
+        "crps": 17.921,
+        "overall": {
+          "n": 30,
+          "rmse": 36.942,
+          "mae": 26.438,
+          "bias": 6.21,
+          "r": 0.1465,
+          "r2_corr": 0.0214,
+          "nse": -0.1782
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 6,
+            "rmse": 20.574,
+            "mae": 17.562,
+            "bias": 17.562,
+            "r": -0.2558,
+            "r2_corr": 0.0654,
+            "nse": -24.3248
+          },
+          "I2_Shazhu": {
+            "n": 6,
+            "rmse": 33.396,
+            "mae": 29.76,
+            "bias": 29.76,
+            "r": -0.5765,
+            "r2_corr": 0.3324,
+            "nse": -245.9076
+          },
+          "I3_Zhushan": {
+            "n": 6,
+            "rmse": 67.666,
+            "mae": 53.162,
+            "bias": -26.444,
+            "r": -0.2008,
+            "r2_corr": 0.0403,
+            "nse": -0.6627
+          },
+          "I4_Yixing": {
+            "n": 6,
+            "rmse": 20.201,
+            "mae": 16.52,
+            "bias": 0.104,
+            "r": -0.4382,
+            "r2_corr": 0.192,
+            "nse": -0.559
+          },
+          "I5_Xidong": {
+            "n": 6,
+            "rmse": 17.265,
+            "mae": 15.184,
+            "bias": 10.067,
+            "r": 0.1191,
+            "r2_corr": 0.0142,
+            "nse": -181.039
+          }
+        }
+      },
+      "lead5": {
+        "threshold_ugl": 20.0,
+        "hits": 15,
+        "misses": 3,
+        "false_alarms": 12,
+        "correct_neg": 0,
+        "POD": 0.833,
+        "FAR": 0.444,
+        "POFD": 1.0,
+        "PSS": -0.167,
+        "CSI": 0.5,
+        "BS": 0.3363,
+        "BSS": -0.401,
+        "ROC_AUC": 0.574,
+        "crps": 18.119,
+        "overall": {
+          "n": 30,
+          "rmse": 37.439,
+          "mae": 28.128,
+          "bias": 10.438,
+          "r": 0.2319,
+          "r2_corr": 0.0538,
+          "nse": -0.2102
+        },
+        "per_intake": {
+          "I1_Mashan": {
+            "n": 6,
+            "rmse": 20.883,
+            "mae": 19.293,
+            "bias": 19.293,
+            "r": -0.7405,
+            "r2_corr": 0.5483,
+            "nse": -25.0931
+          },
+          "I2_Shazhu": {
+            "n": 6,
+            "rmse": 31.039,
+            "mae": 29.424,
+            "bias": 29.424,
+            "r": -0.2348,
+            "r2_corr": 0.0551,
+            "nse": -212.2817
+          },
+          "I3_Zhushan": {
+            "n": 6,
+            "rmse": 68.421,
+            "mae": 55.502,
+            "bias": -12.828,
+            "r": -0.2994,
+            "r2_corr": 0.0896,
+            "nse": -0.7
+          },
+          "I4_Yixing": {
+            "n": 6,
+            "rmse": 22.133,
+            "mae": 18.406,
+            "bias": -0.219,
+            "r": -0.5123,
+            "r2_corr": 0.2624,
+            "nse": -0.8716
+          },
+          "I5_Xidong": {
+            "n": 6,
+            "rmse": 20.916,
+            "mae": 18.016,
+            "bias": 16.52,
+            "r": 0.1379,
+            "r2_corr": 0.019,
+            "nse": -266.1585
+          }
+        }
+      }
+    }
+  },
+  "shore_contrast_s2_lead1": {
+    "C2024_OL": {
+      "nearshore_lt3km": {
+        "n": 3471,
+        "rmse": 51.341,
+        "mae": 43.465,
+        "bias": 35.985,
+        "r": -0.1842,
+        "r2_corr": 0.0339,
+        "nse": -3.9136
+      },
+      "pelagic_ge3km": {
+        "n": 5524,
+        "rmse": 50.035,
+        "mae": 44.186,
+        "bias": 43.111,
+        "r": -0.1062,
+        "r2_corr": 0.0113,
+        "nse": -21.8334
+      }
+    },
+    "C2024_DA_MOD": {
+      "nearshore_lt3km": {
+        "n": 3471,
+        "rmse": 24.044,
+        "mae": 15.197,
+        "bias": 3.505,
+        "r": 0.2109,
+        "r2_corr": 0.0445,
+        "nse": -0.0776
+      },
+      "pelagic_ge3km": {
+        "n": 5524,
+        "rmse": 13.064,
+        "mae": 8.968,
+        "bias": 4.92,
+        "r": 0.1,
+        "r2_corr": 0.01,
+        "nse": -0.5565
+      }
+    },
+    "C2024_DA_S2": {
+      "nearshore_lt3km": {
+        "n": 3471,
+        "rmse": 42.314,
+        "mae": 34.484,
+        "bias": 25.721,
+        "r": -0.1189,
+        "r2_corr": 0.0141,
+        "nse": -2.3376
+      },
+      "pelagic_ge3km": {
+        "n": 5524,
+        "rmse": 34.209,
+        "mae": 28.921,
+        "bias": 27.199,
+        "r": -0.0383,
+        "r2_corr": 0.0015,
+        "nse": -9.6735
+      }
+    },
+    "C2024_DA_S2MOD": {
+      "nearshore_lt3km": {
+        "n": 3471,
+        "rmse": 23.964,
+        "mae": 14.977,
+        "bias": 3.429,
+        "r": 0.2078,
+        "r2_corr": 0.0432,
+        "nse": -0.0705
+      },
+      "pelagic_ge3km": {
+        "n": 5524,
+        "rmse": 12.734,
+        "mae": 8.634,
+        "bias": 4.987,
+        "r": 0.1391,
+        "r2_corr": 0.0193,
+        "nse": -0.479
+      }
+    },
+    "C2025_OL": {
+      "nearshore_lt3km": {
+        "n": 3719,
+        "rmse": 39.865,
+        "mae": 32.336,
+        "bias": 22.339,
+        "r": -0.0783,
+        "r2_corr": 0.0061,
+        "nse": -1.0106
+      },
+      "pelagic_ge3km": {
+        "n": 5251,
+        "rmse": 37.278,
+        "mae": 34.424,
+        "bias": 33.045,
+        "r": -0.1707,
+        "r2_corr": 0.0291,
+        "nse": -11.3732
+      }
+    },
+    "C2025_DA_S2AB": {
+      "nearshore_lt3km": {
+        "n": 3719,
+        "rmse": 35.638,
+        "mae": 27.295,
+        "bias": 16.987,
+        "r": 0.0488,
+        "r2_corr": 0.0024,
+        "nse": -0.6068
+      },
+      "pelagic_ge3km": {
+        "n": 5251,
+        "rmse": 30.134,
+        "mae": 26.12,
+        "bias": 24.572,
+        "r": -0.0451,
+        "r2_corr": 0.002,
+        "nse": -7.0848
+      }
+    },
+    "C2025_DA_S2ABC": {
+      "nearshore_lt3km": {
+        "n": 3719,
+        "rmse": 34.191,
+        "mae": 24.483,
+        "bias": 13.669,
+        "r": 0.0736,
+        "r2_corr": 0.0054,
+        "nse": -0.479
+      },
+      "pelagic_ge3km": {
+        "n": 5251,
+        "rmse": 25.638,
+        "mae": 20.048,
+        "bias": 17.837,
+        "r": -0.0766,
+        "r2_corr": 0.0059,
+        "nse": -4.8524
+      }
+    }
+  }
+}
